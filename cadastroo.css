@@ -1,0 +1,178 @@
+*{
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    display: grid;
+  
+    
+}
+
+#azul{
+display: grid;
+background-color: #1E293B;
+height: 3vh;
+
+}
+
+
+#menu{
+    display: grid;
+    grid-template-columns: 0.2fr 0.2fr 1fr;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+    height: 10vh;
+    
+}
+
+.logo-nome{
+   
+    justify-self: start;
+    padding-top: 15px;
+    padding-left: 15px;
+}
+
+
+.logo{
+    justify-self: end;
+    align-content: center;
+}
+
+#l{
+
+    display: grid;
+    background-color: #FF6B00;
+    height: 87vh;
+    
+
+}
+
+.ul-menu{
+    display: flex;
+    list-style-type: none;
+    gap: 15px;
+   justify-self:center ;
+
+}
+.login{
+    align-items: end;
+}
+
+.cadastro{
+    text-align: center;
+    padding-top: 5px;
+    width: 110px;
+   height: 33px;
+    border-radius: 6px;
+    background-color: #38BDF8;
+  left: none;
+
+}
+
+.cadastro a{
+    color: #ffffff;
+}
+
+.lupa{
+    float: right;
+    width: 30px;
+    height: 32px;
+   
+    padding-bottom: 5px;
+}
+
+.titulo{
+    justify-items: center;
+    padding-top: 40px;
+    font-size: 20px;
+    color: white;
+}
+
+.contato-div{
+    background-color: white;
+    width: 540px;
+    border-radius: 10px;
+    height: 70vh;
+    justify-self: center;
+    align-self: center;
+    
+}
+
+.titulo-contato{
+    padding-top: 20px;
+    font-size: 40px;
+    justify-self: center;
+}
+
+.nome-contato{
+    padding-top: 30px;
+    padding-left: 30px;
+}
+
+.nome-contato-txt{
+    margin-top: 15px;
+    margin-left: 30px;
+    padding-top: 30px;
+    padding-left: 300px;
+    border-radius: 10px;
+}
+
+
+.tell-contato{
+    padding-top: 30px;
+    padding-left: 30px;
+}
+
+.tell-contato-txt{
+    margin-top: 15px;
+    margin-left: 30px;
+    padding-top: 30px;
+    padding-left: 300px;
+    border-radius: 10px;
+}
+
+
+.Mensage-contato{
+    padding-top: 30px;
+    padding-left: 30px;
+}
+
+.Mensagem-contato-txt{
+    margin-top: 15px;
+    margin-left: 30px;
+    padding-top: 60px;
+    padding-left: 300px;
+    border-radius: 10px;
+}
+
+.enviar{
+    color: white;
+    
+    font-size: 40px;
+   
+}
+
+.confirmar-div{
+   
+    margin-top: 30px;
+    margin-left: 30px;
+    width: 480px;
+    height: 80px;
+    padding-left: 160px;
+    padding-top: 15px;
+    border-radius: 10px;
+    background-color: #38BDF8;
+}
+
+
+li{
+   padding-top: 5px;
+    font-size: 20px;
+}
+
+a{
+    
+    color: black;
+    text-decoration: none;
+}

@@ -1,0 +1,282 @@
+*{
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    display: grid;
+    background-color: #E9E9E9;
+    
+}
+
+#azul{
+display: grid;
+background-color: #1E293B;
+height: 3vh;
+
+}
+
+
+#menu{
+    display: grid;
+    grid-template-columns: 0.2fr 0.2fr 1fr;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+    height: 10vh;
+    border-bottom: solid 1px;
+    
+}
+
+.logo-nome{
+   
+    justify-self: start;
+    padding-top: 15px;
+    padding-left: 15px;
+}
+
+
+.logo{
+    justify-self: end;
+    align-content: center;
+}
+
+#l{
+    display: grid;
+    background-color: #ffffff;
+    height: 55vh;
+    grid-template-columns: 1.9fr 1fr;
+
+}
+
+.ul-menu{
+    display: flex;
+    list-style-type: none;
+    gap: 15px;
+   justify-self:center ;
+
+}
+.login{
+    align-items: end;
+}
+
+.cadastro{
+    text-align: center;
+    padding-top: 5px;
+    width: 110px;
+   height: 33px;
+    border-radius: 6px;
+    background-color: #1E293B;
+  left: none;
+
+}
+
+.cadastro a{
+    color: #ffffff;
+}
+
+.lupa{
+    float: right;
+    width: 30px;
+    height: 32px;
+   
+    padding-bottom: 5px;
+}
+
+.titulo{
+    display: flex;
+    padding-left: 180px;
+    padding-top: 40px;
+    font-size: 30px;
+    color: #1E293B;
+}
+
+.l-sub-a{
+    display: grid;
+    grid-template-rows: 0.2fr 1fr 1fr;
+    grid-template-columns: 0.8fr 1fr 1fr;
+    
+    justify-items: center;
+   
+   text-align:  left;
+    font-size: 12px;
+    width: 900px;
+    height: 450px;
+    color: #1E293B;
+    border-radius: 10px;
+    border: solid 2px;
+}
+
+#preco-2{
+    justify-items: center;
+    padding-top: 24px;
+}
+.l-sub-a-2{
+    display: grid;
+    grid-template-rows: 1fr 2.3fr ;
+    grid-template-columns: 1fr 1fr;
+    
+    margin-left: 100px;
+   text-align:  left;
+    font-size: 12px;
+    width: 300px;
+    height: 230px;
+    color: #1E293B;
+    border-radius: 10px;
+    border: solid 2px;
+}
+
+.l-sub-a-3{
+    display: grid;
+    grid-template-rows: 1fr 2.3fr ;
+    
+    position: absolute;
+    bottom: 350px;
+    left: 1080px;
+    margin-left: 100px;
+   text-align:  left;
+    font-size: 12px;
+    width: 300px;
+    height: 180px;
+    color: #1E293B;
+    border-radius: 10px;
+    border: solid 2px;
+}
+
+.l-botn {
+   color: white;
+}
+
+.l-div-botn{
+    background-color: #FF6B00;
+    
+    border-radius: 6px;
+    width: 180px;
+    height: 45px;
+    text-align: center;
+
+    margin-right: 160px;
+    margin-top: 30px;
+
+
+}
+
+.butn-cont{
+    justify-self: center;
+    margin-top: 30px;
+    border-radius: 5px;
+    width: 235px;
+    height: 50px;
+    background-color: #FF6B00;
+}
+
+.butn-cont-2{
+    justify-self: center;
+    margin-top: 30px;
+    border-radius: 5px;
+    width: 235px;
+    height: 50px;
+    border: solid 1px;
+    border-color:  #FF6B00
+}
+
+.butn-cont-nome{
+   text-align: center;
+   padding-top: 10px;
+   color: white;
+}
+
+.butn-cont-nome-2{
+    text-align: center;
+    padding-top: 10px;
+    color: #FF6B00;
+ }
+#sp-lt{
+    padding-left: 500px;
+    padding-top: 40px;
+    
+}
+
+.hrr{
+    border-top: solid 2px;
+    width: 900px;
+}
+
+.img-l{
+    width: 180px;
+    height: 150px;
+  
+ 
+}
+.i{
+    border-top  :solid 2px ;
+    width: 900px;
+}
+
+#l-sub-t{
+    width: 10px;
+    height: 10px;
+    font-size: 30px;
+    padding-top: 10px;
+    padding-left: 10px;
+}
+
+#l-sub-tt{
+    width: 10px;
+    height: 10px;
+    font-size: 20px;
+    padding-top: 10px;
+    padding-left: 80px;
+}
+
+.div-produto{
+    display: flex;
+    align-self: center;
+    justify-self: start;
+    gap: 50px;
+}
+
+.div-quantidade{
+   
+    display: flex;
+    align-self: center;
+    padding: 10px 0px 0px 12px;
+    gap: 13px;
+    background-color:#D9D9D9;
+    border-radius: 5px;
+    width: 80px;
+    height: 40px;
+}
+
+.div-produto{
+  height: 30px;
+  
+  align-self: center;
+}
+
+
+.div-proco{
+    align-self: center;
+}
+
+#preco{
+    color: #FF6B00;
+}
+
+#preco-3{
+    padding-bottom: 10px;
+    color: #D9D9D9 ;
+}
+
+#preco-span{
+    color: #FF6B00;
+}
+li{
+   padding-top: 5px;
+    font-size: 20px;
+}
+
+a{
+    
+    color: black;
+    text-decoration: none;
+}
